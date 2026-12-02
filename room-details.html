@@ -1,0 +1,219 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Room Details | StayEase</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header class="site-header">
+        <div class="container navbar">
+
+            <a href="index.html" class="logo">StayEase<span>.</span></a>
+
+            <nav class="nav-links" id="navLinks">
+                <a href="index.html">Home</a>
+                <a href="hotels.html">Hotels</a>
+                <a href="about.html">About</a>
+                <a href="contact.html">Contact</a>
+                <a href="my-bookings.html">My Bookings</a>
+            </nav>
+
+            <button class="menu-toggle" id="menuToggle">
+                ☰
+            </button>
+
+        </div>
+    </header>
+
+
+    <!-- PAGE BANNER -->
+    <section class="page-banner">
+        <div class="container">
+            <p>STAYEASE COLLECTION</p>
+            <h1>Discover Your Perfect Room</h1>
+            <p>Comfort, elegance and unforgettable experiences.</p>
+        </div>
+    </section>
+
+
+    <!-- HOTEL INFORMATION -->
+    <section class="container room-hotel-info">
+        <p class="section-label">YOUR SELECTED HOTEL</p>
+
+        <h2 id="roomHotelName">Loading hotel...</h2>
+
+        <p id="roomHotelLocation">Madikeri, Coorg</p>
+    </section>
+
+
+    <!-- ROOM DETAILS -->
+    <section class="container room-details-page">
+
+        <div class="room-page-heading">
+            <div>
+                <p class="section-label">EXPLORE OUR ROOMS</p>
+                <h2>Choose Your Stay</h2>
+                <p>Select a room that suits your comfort and budget.</p>
+            </div>
+        </div>
+
+
+        <!-- ROOM CARDS -->
+        <div class="room-options-grid" id="roomOptionsGrid">
+
+            <article class="room-option-card">
+
+                <img
+                    src="https://images.unsplash.com/photo-1611892440504-42a792e24d32?w=900"
+                    alt="Deluxe hotel room">
+
+                <div class="room-option-content">
+
+                    <p class="section-label">COMFORT COLLECTION</p>
+
+                    <h3>Deluxe Room</h3>
+
+                    <p>
+                        A comfortable and elegant room with beautiful
+                        interiors and modern amenities.
+                    </p>
+
+                    <div class="room-features">
+                        <span>🛏 King Bed</span>
+                        <span>👥 2 Guests</span>
+                        <span>📶 Free Wi-Fi</span>
+                        <span>❄ Air Conditioning</span>
+                    </div>
+
+                    <div class="room-option-bottom">
+
+                        <div>
+                            <h3>₹5,000</h3>
+                            <small>Per night</small>
+                        </div>
+
+                        <button class="primary-button select-room-btn"
+                                data-room="deluxe">
+                            Select Room
+                        </button>
+
+                    </div>
+
+                </div>
+            </article>
+
+
+            <article class="room-option-card">
+
+                <img
+                    src="https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?w=900"
+                    alt="Premium hotel room">
+
+                <div class="room-option-content">
+
+                    <p class="section-label">PREMIUM COLLECTION</p>
+
+                    <h3>Premium Room</h3>
+
+                    <p>
+                        Enjoy extra space, premium furnishings and
+                        relaxing views during your stay.
+                    </p>
+
+                    <div class="room-features">
+                        <span>🛏 Queen Bed</span>
+                        <span>👥 3 Guests</span>
+                        <span>📶 Free Wi-Fi</span>
+                        <span>🌄 Scenic View</span>
+                    </div>
+
+                    <div class="room-option-bottom">
+
+                        <div>
+                            <h3>₹7,500</h3>
+                            <small>Per night</small>
+                        </div>
+
+                        <button class="primary-button select-room-btn"
+                                data-room="premium">
+                            Select Room
+                        </button>
+
+                    </div>
+
+                </div>
+            </article>
+
+
+            <article class="room-option-card">
+
+                <img
+                    src="https://images.unsplash.com/photo-1613977257363-707ba9348227?w=900"
+                    alt="Luxury hotel suite">
+
+                <div class="room-option-content">
+
+                    <p class="section-label">LUXURY COLLECTION</p>
+
+                    <h3>Luxury Suite</h3>
+
+                    <p>
+                        Experience exceptional luxury with spacious
+                        interiors and exclusive facilities.
+                    </p>
+
+                    <div class="room-features">
+                        <span>🛏 King Bed</span>
+                        <span>👥 4 Guests</span>
+                        <span>📶 Free Wi-Fi</span>
+                        <span>🛁 Private Bathtub</span>
+                    </div>
+
+                    <div class="room-option-bottom">
+
+                        <div>
+                            <h3>₹10,000</h3>
+                            <small>Per night</small>
+                        </div>
+
+                        <button class="primary-button select-room-btn"
+                                data-room="suite">
+                            Select Room
+                        </button>
+
+                    </div>
+
+                </div>
+            </article>
+
+        </div>
+
+        <p id="roomSelectionMessage" class="room-selection-message"></p>
+
+    </section>
+
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+        <div class="container footer-bottom">
+            <p>© 2026 StayEase. All Rights Reserved.</p>
+            <p>Experience Luxury. Experience Coorg.</p>
+        </div>
+    </footer>
+
+
+    <script src="room-details.js"></script>
+
+</body>
+</html>

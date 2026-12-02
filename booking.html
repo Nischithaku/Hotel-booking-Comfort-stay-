@@ -1,0 +1,367 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Complete Your Booking | StayEase</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header class="site-header">
+        <div class="container navbar">
+
+            <a href="index.html" class="logo">
+                StayEase<span>.</span>
+            </a>
+
+            <nav class="nav-links" id="navLinks">
+                <a href="index.html">Home</a>
+                <a href="hotels.html">Hotels</a>
+                <a href="about.html">About</a>
+                <a href="contact.html">Contact</a>
+                <a href="my-bookings.html">My Bookings</a>
+            </nav>
+
+            <button class="menu-toggle" id="menuToggle">
+                ☰
+            </button>
+
+        </div>
+    </header>
+
+
+    <!-- PAGE BANNER -->
+    <section class="page-banner">
+        <div class="container">
+
+            <p>YOUR JOURNEY STARTS HERE</p>
+
+            <h1>Complete Your Booking</h1>
+
+            <p>
+                A few more details before your relaxing Coorg escape.
+            </p>
+
+        </div>
+    </section>
+
+
+    <!-- BOOKING SECTION -->
+    <section class="container booking-page">
+
+        <div class="booking-heading">
+
+            <p class="section-label">RESERVATION DETAILS</p>
+
+            <h2>Confirm Your Stay</h2>
+
+            <p>
+                Please provide your details to complete your reservation.
+            </p>
+
+        </div>
+
+
+        <div class="booking-layout">
+
+            <!-- LEFT: GUEST FORM -->
+            <div class="booking-form-card">
+
+                <form id="bookingForm">
+
+                    <h3>Guest Information</h3>
+
+                    <p class="form-description">
+                        Enter the details of the primary guest.
+                    </p>
+
+
+                    <div class="booking-input-grid">
+
+                        <div class="form-group">
+                            <label for="guestName">Full Name *</label>
+
+                            <input
+                                type="text"
+                                id="guestName"
+                                name="guestName"
+                                placeholder="Enter your full name"
+                                required
+                                minlength="3"
+                            >
+                        </div>
+
+
+                        <div class="form-group">
+                            <label for="guestEmail">Email Address *</label>
+
+                            <input
+                                type="email"
+                                id="guestEmail"
+                                name="guestEmail"
+                                placeholder="Enter your email"
+                                required
+                            >
+                        </div>
+
+
+                        <div class="form-group">
+                            <label for="guestPhone">Mobile Number *</label>
+
+                            <input
+                                type="tel"
+                                id="guestPhone"
+                                name="guestPhone"
+                                placeholder="10-digit mobile number"
+                                pattern="[6-9][0-9]{9}"
+                                maxlength="10"
+                                required
+                            >
+                        </div>
+
+
+                        <div class="form-group">
+                            <label for="guestCountry">Country *</label>
+
+                            <select id="guestCountry" name="guestCountry" required>
+                                <option value="India" selected>India</option>
+                                <option value="Other">Other</option>
+                            </select>
+                        </div>
+
+                    </div>
+
+
+                    <div class="booking-divider"></div>
+
+
+                    <h3>Stay Information</h3>
+
+                    <div class="booking-input-grid">
+
+                        <div class="form-group">
+                            <label for="bookingCheckin">Check-in Date *</label>
+
+                            <input
+                                type="date"
+                                id="bookingCheckin"
+                                name="checkin"
+                                required
+                            >
+                        </div>
+
+
+                        <div class="form-group">
+                            <label for="bookingCheckout">Check-out Date *</label>
+
+                            <input
+                                type="date"
+                                id="bookingCheckout"
+                                name="checkout"
+                                required
+                            >
+                        </div>
+
+
+                        <div class="form-group">
+                            <label for="bookingGuests">Number of Guests *</label>
+
+                            <select id="bookingGuests" name="guests" required>
+                                <option value="1">1 Guest</option>
+                                <option value="2" selected>2 Guests</option>
+                                <option value="3">3 Guests</option>
+                                <option value="4">4 Guests</option>
+                                <option value="5">5 Guests</option>
+                                <option value="6">6 Guests</option>
+                            </select>
+                        </div>
+
+
+                        <div class="form-group">
+                            <label for="bookingRooms">Number of Rooms *</label>
+
+                            <select id="bookingRooms" name="rooms" required>
+                                <option value="1" selected>1 Room</option>
+                                <option value="2">2 Rooms</option>
+                                <option value="3">3 Rooms</option>
+                                <option value="4">4 Rooms</option>
+                            </select>
+                        </div>
+
+                    </div>
+
+
+                    <div class="form-group full-width">
+                        <label for="specialRequest">
+                            Special Requests (Optional)
+                        </label>
+
+                        <textarea
+                            id="specialRequest"
+                            name="specialRequest"
+                            rows="4"
+                            placeholder="Any special requirements for your stay?"
+                        ></textarea>
+                    </div>
+
+
+                    <div class="booking-terms">
+
+                        <label>
+                            <input
+                                type="checkbox"
+                                id="bookingTerms"
+                                required
+                            >
+
+                            I agree to the booking terms and conditions.
+                        </label>
+
+                    </div>
+
+
+                    <p id="bookingError" class="booking-error"></p>
+
+
+                    <button type="submit" class="primary-button booking-submit">
+                        Continue to Payment →
+                    </button>
+
+                </form>
+
+            </div>
+
+
+            <!-- RIGHT: BOOKING SUMMARY -->
+            <aside class="booking-summary-card">
+
+                <p class="section-label">YOUR RESERVATION</p>
+
+                <h3>Booking Summary</h3>
+
+
+                <div class="booking-summary-image">
+                    <img
+                        src="https://images.unsplash.com/photo-1611892440504-42a792e24d32?w=900"
+                        alt="Luxury hotel room"
+                    >
+                </div>
+
+
+                <div class="summary-hotel-details">
+
+                    <h4 id="summaryHotelName">
+                        Selected Hotel
+                    </h4>
+
+                    <p id="summaryHotelLocation">
+                        Madikeri, Coorg
+                    </p>
+
+                    <div class="summary-divider"></div>
+
+                    <p>
+                        <span>Selected Room</span>
+                        <strong id="summaryRoomName">-</strong>
+                    </p>
+
+                    <p>
+                        <span>Check-in</span>
+                        <strong id="summaryCheckin">-</strong>
+                    </p>
+
+                    <p>
+                        <span>Check-out</span>
+                        <strong id="summaryCheckout">-</strong>
+                    </p>
+
+                    <p>
+                        <span>Guests</span>
+                        <strong id="summaryGuests">2</strong>
+                    </p>
+
+                    <p>
+                        <span>Rooms</span>
+                        <strong id="summaryRooms">1</strong>
+                    </p>
+
+                    <p>
+                        <span>Total Nights</span>
+                        <strong id="summaryNights">1</strong>
+                    </p>
+
+                </div>
+
+
+                <div class="summary-divider"></div>
+
+
+                <div class="price-breakdown">
+
+                    <p>
+                        <span>Room Price</span>
+                        <strong id="summaryRoomPrice">₹0</strong>
+                    </p>
+
+                    <p>
+                        <span>Taxes (5%)</span>
+                        <strong id="summaryTax">₹0</strong>
+                    </p>
+
+                    <p>
+                        <span>Service Fee</span>
+                        <strong id="summaryServiceFee">₹0</strong>
+                    </p>
+
+                    <div class="summary-total">
+
+                        <span>Total Amount</span>
+
+                        <strong id="summaryTotal">₹0</strong>
+
+                    </div>
+
+                </div>
+
+
+                <p class="booking-secure-note">
+                    🔒 Your reservation details are stored securely
+                    in this demo application.
+                </p>
+
+            </aside>
+
+        </div>
+
+    </section>
+
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+
+        <div class="container footer-bottom">
+
+            <p>© 2026 StayEase. All Rights Reserved.</p>
+
+            <p>Experience Luxury. Experience Coorg.</p>
+
+        </div>
+
+    </footer>
+
+
+    <script src="bookings.js"></script>
+
+</body>
+</html>

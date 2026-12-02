@@ -1,0 +1,660 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <!-- Defines character encoding -->
+    <meta charset="UTF-8">
+
+    <!-- Makes website responsive on mobile -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Website title -->
+    <title>StayEase | Luxury Hotels in Madikeri</title>
+
+    <!-- Website description -->
+    <meta name="description"
+        content="Discover luxury hotels and resorts in Madikeri, Coorg.">
+
+    <!-- Connect Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Connect CSS file -->
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <!-- NAVIGATION BAR START -->
+    <header class="site-header">
+
+        <nav class="navbar">
+
+            <!-- Website Logo -->
+            <a href="index.html" class="logo">
+                Stay<span>Ease.</span>
+            </a>
+
+            <!-- Navigation Links -->
+            <ul class="nav-links">
+
+                <li>
+                    <a href="index.html">Home</a>
+                </li>
+
+                <li>
+                    <a href="hotels.html">Hotels</a>
+                </li>
+
+                <li>
+                    <a href="about.html">About</a>
+                </li>
+
+                <li>
+                    <a href="contact.html">Contact</a>
+                </li>
+
+                <li>
+                    <a href="my-bookings.html">My Bookings</a>
+                </li>
+
+            </ul>
+
+            <!-- Explore Button -->
+            <a href="hotels.html" class="nav-button">
+                Explore Stays
+            </a>
+
+            <!-- Mobile Menu Button -->
+            <button class="menu-toggle" id="menuToggle">
+                ☰
+            </button>
+
+        </nav>
+
+    </header>
+    <!-- NAVIGATION BAR END -->
+
+
+    <!-- HERO SECTION START -->
+    <section class="hero">
+
+        <!-- Dark overlay over background image -->
+        <div class="hero-overlay"></div>
+
+        <!-- Hero content -->
+        <div class="hero-content">
+
+            <p class="hero-tagline">
+                WELCOME TO THE HILLS OF COORG
+            </p>
+
+            <h1>
+                Where Luxury
+                <br>
+                Meets <span>Nature.</span>
+            </h1>
+
+            <p class="hero-description">
+                Escape into the misty mountains of Madikeri.
+                Discover extraordinary stays surrounded by
+                coffee plantations and breathtaking landscapes.
+            </p>
+
+            <!-- Hero buttons -->
+            <div class="hero-buttons">
+
+                <a href="#featured-hotels" class="primary-button">
+                    Discover Stays
+                </a>
+
+                <a href="#experiences" class="secondary-button">
+                    Explore Experiences
+                </a>
+
+            </div>
+
+        </div>
+
+        <!-- Location coordinates -->
+        <div class="hero-bottom">
+
+            <span>12.4244° N</span>
+
+            <span>75.7382° E</span>
+
+            <span>COORG · KARNATAKA · INDIA</span>
+
+        </div>
+
+    </section>
+    <!-- HERO SECTION END -->
+
+
+    <!-- HOTEL SEARCH SECTION START -->
+    <section class="search-section">
+
+        <div class="search-heading">
+
+            <p class="section-label">
+                PLAN YOUR ESCAPE
+            </p>
+
+            <h2>Find Your Perfect Stay</h2>
+
+        </div>
+
+        <!-- Hotel search form -->
+        <form id="hotelSearchForm" class="search-form">
+
+            <!-- Destination -->
+            <div class="search-field">
+
+                <label for="destination">
+                    Destination
+                </label>
+
+                <select id="destination" name="destination">
+
+                    <option value="Madikeri">
+                        Madikeri, Coorg
+                    </option>
+
+                </select>
+
+            </div>
+
+            <!-- Check-in date -->
+            <div class="search-field">
+
+                <label for="checkin">
+                    Check-in
+                </label>
+
+                <input
+                    type="date"
+                    id="checkin"
+                    name="checkin"
+                    required
+                >
+
+            </div>
+
+            <!-- Check-out date -->
+            <div class="search-field">
+
+                <label for="checkout">
+                    Check-out
+                </label>
+
+                <input
+                    type="date"
+                    id="checkout"
+                    name="checkout"
+                    required
+                >
+
+            </div>
+
+            <!-- Guest selection -->
+            <div class="search-field">
+
+                <label for="guests">
+                    Guests
+                </label>
+
+                <select id="guests" name="guests">
+
+                    <option value="1">1 Guest</option>
+                    <option value="2" selected>2 Guests</option>
+                    <option value="3">3 Guests</option>
+                    <option value="4">4 Guests</option>
+                    <option value="5">5 Guests</option>
+                    <option value="6">6 Guests</option>
+
+                </select>
+
+            </div>
+
+            <!-- Room selection -->
+            <div class="search-field">
+
+                <label for="rooms">
+                    Rooms
+                </label>
+
+                <select id="rooms" name="rooms">
+
+                    <option value="1">1 Room</option>
+                    <option value="2">2 Rooms</option>
+                    <option value="3">3 Rooms</option>
+                    <option value="4">4 Rooms</option>
+
+                </select>
+
+            </div>
+
+            <!-- Search button -->
+            <button type="submit" class="search-button">
+                Search Stays
+            </button>
+
+        </form>
+
+    </section>
+
+<!-- INTRODUCTION SECTION START -->
+
+<section class="intro-section">
+
+    <!-- Left side image -->
+    <div class="intro-image">
+
+        <img
+            src="https://images.unsplash.com/photo-1449158743715-0a90ebb6d2d8?w=1000"
+            alt="Green mountain landscape of Coorg"
+        >
+
+    </div>
+
+    <!-- Right side content -->
+    <div class="intro-content">
+
+        <p class="section-label">
+            THE BEAUTY OF COORG
+        </p>
+
+        <h2>
+            A Destination
+            <br>
+            Beyond <span>Ordinary.</span>
+        </h2>
+
+        <p>
+            Nestled among the Western Ghats,
+            Madikeri welcomes you with mist-covered
+            mountains, endless coffee plantations,
+            peaceful forests and unforgettable hospitality.
+        </p>
+
+        <p>
+            At StayEase, we bring together carefully
+            selected stays that make every journey
+            truly special.
+        </p>
+
+        <a href="about.html" class="text-link">
+            Discover Our Story →
+        </a>
+
+    </div>
+
+</section>
+
+
+<!-- FEATURED HOTELS SECTION START -->
+
+<section class="featured-section" id="featured-hotels">
+
+    <!-- Section heading -->
+    <div class="section-heading">
+
+        <div>
+
+            <p class="section-label">
+                HANDPICKED FOR YOU
+            </p>
+
+            <h2>
+                Exceptional Places to Stay
+            </h2>
+
+        </div>
+
+        <a href="hotels.html" class="text-link">
+            View All Hotels →
+        </a>
+
+    </div>
+
+
+    <!-- Hotel cards container -->
+    <div class="hotel-grid" id="featuredHotelGrid">
+
+
+        <!-- HOTEL CARD 1 -->
+
+        <article class="hotel-card">
+
+            <div class="hotel-image">
+
+                <img
+                    src="coorgwilderness.jfif"
+                    alt="Luxury mountain resort"
+                >
+
+                <span class="hotel-badge">
+                    LUXURY ESCAPE
+                </span>
+
+            </div>
+
+            <div class="hotel-info">
+
+                <p class="hotel-location">
+                    MADIKERI, COORG
+                </p>
+
+                <h3>
+                    Coorg Wilderness Resort & Spa
+                </h3>
+
+                <p>
+                    An elegant mountain escape surrounded
+                    by breathtaking natural beauty.
+                </p>
+
+                <div class="hotel-bottom">
+
+                    <span>
+                        From ₹8,500 / night
+                    </span>
+
+                    <a href="hotels.html">
+                        Explore →
+                    </a>
+
+                </div>
+
+            </div>
+
+        </article>
+
+
+        <!-- HOTEL CARD 2 -->
+
+        <article class="hotel-card">
+
+            <div class="hotel-image">
+
+                <img
+                    src="tajmadikeri.jfif"
+                    alt="Luxury resort swimming pool"
+                >
+
+                <span class="hotel-badge">
+                    PREMIUM STAY
+                </span>
+
+            </div>
+
+            <div class="hotel-info">
+
+                <p class="hotel-location">
+                    MADIKERI, COORG
+                </p>
+
+                <h3>
+                    Taj Madikeri Resort & Spa
+                </h3>
+
+                <p>
+                    Experience premium comfort in a
+                    peaceful forest-inspired setting.
+                </p>
+
+                <div class="hotel-bottom">
+
+                    <span>
+                        From ₹10,000 / night
+                    </span>
+
+                    <a href="hotels.html">
+                        Explore →
+                    </a>
+
+                </div>
+
+            </div>
+
+        </article>
+
+
+        <!-- HOTEL CARD 3 -->
+
+        <article class="hotel-card">
+
+            <div class="hotel-image">
+
+                <img
+                    src="https://media.istockphoto.com/id/468149534/photo/small-water-pond-surrounded-by-greenery.webp?a=1&b=1&s=612x612&w=0&k=20&c=_iP01LdjEK3ITMR6cCi49RfC5xQaspBSYAUiNyKunMk="
+                    alt="Luxury nature resort"
+                >
+
+                <span class="hotel-badge">
+                    MODERN STAY 
+                </span>
+
+            </div>
+
+            <div class="hotel-info">
+
+                <p class="hotel-location">
+                    MADIKERI, COORG
+                </p>
+
+                <h3>Club Mahindra Resort 
+                    
+                </h3>
+
+                <p>
+                    Relax in beautiful surroundings with
+                    exceptional hospitality.
+                </p>
+
+                <div class="hotel-bottom">
+
+                    <span>
+                        From ₹7,000 / night
+                    </span>
+
+                    <a href="hotels.html">
+                        Explore →
+                    </a>
+
+                </div>
+
+            </div>
+
+        </article>
+
+
+    </div>
+
+</section>
+
+<!-- FEATURED HOTELS SECTION END -->
+
+<!-- EXPERIENCES SECTION START -->
+
+<section class="experience-section" id="experiences">
+
+    <!-- Heading -->
+    <div class="experience-heading">
+
+        <p class="section-label">
+            EXPERIENCE MADIKERI
+        </p>
+
+        <h2>
+            More Than Just
+            <span>A Stay.</span>
+        </h2>
+
+        <p>
+            Discover the experiences that make
+            Coorg an unforgettable destination.
+        </p>
+
+    </div>
+
+
+    <!-- Experience cards -->
+    <div class="experience-grid">
+
+
+        <!-- EXPERIENCE 1 -->
+
+        <div class="experience-card experience-large">
+
+            <img
+                src="https://images.unsplash.com/photo-1448375240586-882707db888b?w=1000"
+                alt="Beautiful forest"
+            >
+
+            <div class="experience-text">
+
+                <span>01 / NATURE</span>
+
+                <h3>
+                    Into the Wild
+                </h3>
+
+            </div>
+
+        </div>
+
+
+        <!-- EXPERIENCE 2 -->
+
+        <div class="experience-card">
+
+            <img
+                src="https://images.unsplash.com/photo-1442512595331-e89e73853f31?w=800"
+                alt="Coffee plantation"
+            >
+
+            <div class="experience-text">
+
+                <span>02 / COFFEE</span>
+
+                <h3>
+                    Coffee Trails
+                </h3>
+
+            </div>
+
+        </div>
+
+
+        <!-- EXPERIENCE 3 -->
+
+        <div class="experience-card">
+
+            <img
+                src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?w=800"
+                alt="Mountain landscape"
+            >
+
+            <div class="experience-text">
+
+                <span>03 / ADVENTURE</span>
+
+                <h3>
+                    Mountain Escapes
+                </h3>
+
+            </div>
+
+        </div>
+
+
+    </div>
+
+</section>
+
+<!-- EXPERIENCES SECTION END -->
+
+<!-- ================= FOOTER ================= -->
+
+<footer class="site-footer">
+
+    <div class="container footer-grid">
+
+        <!-- BRAND INFORMATION -->
+        <div class="footer-column">
+
+            <a href="index.html" class="logo">
+                StayEase<span>.</span>
+            </a>
+
+            <p>
+                Experience the beauty of Coorg with exceptional
+                hospitality, peaceful surroundings and luxurious stays.
+                Your perfect getaway begins with StayEase.
+            </p>
+
+        </div>
+
+
+        <!-- QUICK LINKS -->
+        <div class="footer-column">
+
+            <h3>Explore</h3>
+
+            <a href="index.html">Home</a>
+            <a href="hotels.html">Our Hotels</a>
+            <a href="about.html">About Us</a>
+            <a href="contact.html">Contact Us</a>
+
+        </div>
+
+
+        <!-- SERVICES -->
+        <div class="footer-column">
+
+            <h3>Guest Services</h3>
+
+            <a href="hotels.html">Find a Hotel</a>
+            <a href="room-details.html">Explore Rooms</a>
+            <a href="my-bookings.html">My Bookings</a>
+            <a href="contact.html">Help & Support</a>
+
+        </div>
+
+
+        <!-- CONTACT INFORMATION -->
+        <div class="footer-column">
+
+            <h3>Get in Touch</h3>
+
+            <p>📍 Madikeri, Coorg, Karnataka</p>
+            <p>📧 support@stayease.com</p>
+            <p>📞 +91 98765 43210</p>
+
+        </div>
+
+    </div>
+
+
+    <!-- FOOTER COPYRIGHT -->
+    <div class="container footer-bottom">
+
+        <p>© 2026 StayEase. All Rights Reserved.</p>
+
+        <p>Where Luxury Meets Nature.</p>
+
+    </div>
+
+</footer>
+
+<!-- ================= END FOOTER ================= -->
+
+
+</body>
+</html>

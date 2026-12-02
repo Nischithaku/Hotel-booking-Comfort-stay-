@@ -1,0 +1,415 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Luxury Hotels in Madikeri | StayEase</title>
+
+    <meta name="description"
+        content="Explore luxury hotels and resorts in Madikeri, Coorg with StayEase. Discover beautiful stays and comfortable rooms.">
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <!-- ================= HEADER ================= -->
+
+    <header class="site-header">
+
+        <nav class="navbar">
+
+            <a href="index.html" class="logo">
+                Stay<span>Ease.</span>
+            </a>
+
+            <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">
+                ☰
+            </button>
+
+            <ul class="nav-links" id="navLinks">
+
+                <li>
+                    <a href="index.html">Home</a>
+                </li>
+
+                <li>
+                    <a href="hotels.html">Hotels</a>
+                </li>
+
+                <li>
+                    <a href="about.html">About</a>
+                </li>
+
+                <li>
+                    <a href="contact.html">Contact</a>
+                </li>
+
+                <li>
+                    <a href="my-bookings.html">My Bookings</a>
+                </li>
+
+            </ul>
+
+            <a href="hotels.html" class="nav-button">
+                Explore Stays
+            </a>
+
+        </nav>
+
+    </header>
+
+
+    <!-- ================= PAGE BANNER ================= -->
+
+    <section class="page-banner">
+
+        <div class="container">
+
+            <p class="section-label">
+                DISCOVER YOUR PERFECT STAY
+            </p>
+
+            <h1>Hotels in Madikeri</h1>
+
+            <p>
+                Discover exceptional stays surrounded by the
+                breathtaking hills, forests and coffee plantations
+                of Coorg.
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= HOTEL SEARCH ================= -->
+
+    <section class="search-section">
+
+        <form class="search-form" id="hotelSearchForm">
+
+            <div class="search-field">
+
+                <label for="destination">Destination</label>
+
+                <select id="destination" name="destination">
+
+                    <option value="Madikeri">Madikeri, Coorg</option>
+
+                </select>
+
+            </div>
+
+
+            <div class="search-field">
+
+                <label for="checkin">Check In</label>
+
+                <input
+                    type="date"
+                    id="checkin"
+                    name="checkin"
+                    required
+                >
+
+            </div>
+
+
+            <div class="search-field">
+
+                <label for="checkout">Check Out</label>
+
+                <input
+                    type="date"
+                    id="checkout"
+                    name="checkout"
+                    required
+                >
+
+            </div>
+
+
+            <div class="search-field">
+
+                <label for="guests">Guests</label>
+
+                <select id="guests" name="guests">
+
+                    <option value="1">1 Guest</option>
+                    <option value="2" selected>2 Guests</option>
+                    <option value="3">3 Guests</option>
+                    <option value="4">4 Guests</option>
+                    <option value="5">5 Guests</option>
+                    <option value="6">6 Guests</option>
+
+                </select>
+
+            </div>
+
+
+            <div class="search-field">
+
+                <label for="rooms">Rooms</label>
+
+                <select id="rooms" name="rooms">
+
+                    <option value="1" selected>1 Room</option>
+                    <option value="2">2 Rooms</option>
+                    <option value="3">3 Rooms</option>
+                    <option value="4">4 Rooms</option>
+
+                </select>
+
+            </div>
+
+
+            <button type="submit" class="search-button">
+                Search
+            </button>
+
+        </form>
+
+    </section>
+
+
+    <!-- ================= HOTELS LISTING ================= -->
+
+    <main class="hotels-page">
+
+        <div class="hotels-layout">
+
+
+            <!-- FILTER SIDEBAR -->
+
+            <aside class="filter-panel">
+
+                <h3>Filter Hotels</h3>
+
+
+                <div class="filter-group">
+
+                    <label for="categoryFilter">
+                        Hotel Category
+                    </label>
+
+                    <select id="categoryFilter">
+
+                        <option value="all">All Categories</option>
+                        <option value="luxury">Luxury Resort</option>
+                        <option value="premium">Premium Stay</option>
+                        <option value="nature">Nature Retreat</option>
+                        <option value="budget">Budget Stay</option>
+
+                    </select>
+
+                </div>
+
+
+                <div class="filter-group">
+
+                    <label for="priceFilter">
+                        Maximum Price Per Night
+                    </label>
+
+                    <select id="priceFilter">
+
+                        <option value="all">Any Price</option>
+                        <option value="5000">Under ₹5,000</option>
+                        <option value="8000">Under ₹8,000</option>
+                        <option value="12000">Under ₹12,000</option>
+                        <option value="20000">Under ₹20,000</option>
+
+                    </select>
+
+                </div>
+
+
+                <div class="filter-group">
+
+                    <label for="ratingFilter">
+                        Minimum Rating
+                    </label>
+
+                    <select id="ratingFilter">
+
+                        <option value="0">All Ratings</option>
+                        <option value="3">3+ Stars</option>
+                        <option value="4">4+ Stars</option>
+                        <option value="4.5">4.5+ Stars</option>
+
+                    </select>
+
+                </div>
+
+
+                <button type="button" class="outline-button" id="clearFilters">
+                    Clear Filters
+                </button>
+
+            </aside>
+
+
+            <!-- HOTEL RESULTS -->
+
+            <section class="hotel-results">
+
+                <div class="hotel-results-header">
+
+                    <div>
+
+                        <p class="section-label">
+                            STAYEASE COLLECTION
+                        </p>
+
+                        <h2>Explore Our Stays</h2>
+
+                        <p id="hotelCount">
+                            Discover beautiful stays in Madikeri.
+                        </p>
+
+                    </div>
+
+
+                    <div>
+
+                        <select id="sortHotels" aria-label="Sort hotels">
+
+                            <option value="recommended">
+                                Recommended
+                            </option>
+
+                            <option value="low">
+                                Price: Low to High
+                            </option>
+
+                            <option value="high">
+                                Price: High to Low
+                            </option>
+
+                            <option value="rating">
+                                Highest Rated
+                            </option>
+
+                        </select>
+
+                    </div>
+
+                </div>
+
+
+                <!-- JAVASCRIPT WILL DISPLAY HOTEL CARDS HERE -->
+
+                <div class="hotel-list-grid" id="hotelGrid">
+
+                    <div class="empty-state">
+                        <p>Loading hotels...</p>
+                    </div>
+
+                </div>
+
+
+                <!-- NO RESULTS MESSAGE -->
+
+                <div class="empty-state" id="noHotelsMessage" hidden>
+
+                    <h3>No Hotels Found</h3>
+
+                    <p>
+                        Try changing your filters to explore
+                        more Madikeri stays.
+                    </p>
+
+                </div>
+
+            </section>
+
+        </div>
+
+    </main>
+
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer class="site-footer">
+
+        <div class="footer-grid">
+
+
+            <div class="footer-column">
+
+                <a href="index.html" class="logo">
+                    Stay<span>Ease.</span>
+                </a>
+
+                <p>
+                    Experience the beauty of Madikeri with
+                    thoughtfully selected stays and memorable
+                    travel experiences.
+                </p>
+
+            </div>
+
+
+            <div class="footer-column">
+
+                <h3>Quick Links</h3>
+
+                <a href="index.html">Home</a>
+                <a href="hotels.html">Explore Hotels</a>
+                <a href="about.html">About Us</a>
+                <a href="contact.html">Contact Us</a>
+
+            </div>
+
+
+            <div class="footer-column">
+
+                <h3>Explore</h3>
+
+                <a href="hotels.html">Luxury Resorts</a>
+                <a href="hotels.html">Nature Retreats</a>
+                <a href="hotels.html">Premium Stays</a>
+                <a href="my-bookings.html">My Bookings</a>
+
+            </div>
+
+
+            <div class="footer-column">
+
+                <h3>Get In Touch</h3>
+
+                <p>Madikeri, Coorg, Karnataka, India</p>
+
+                <p>StayEase Customer Support</p>
+
+                <p>support@stayease.com</p>
+
+            </div>
+
+
+        </div>
+
+
+        <div class="footer-bottom">
+
+            <p>
+                © 2026 StayEase. All Rights Reserved.
+            </p>
+
+        </div>
+
+    </footer>
+
+
+    <!-- JAVASCRIPT -->
+
+    <script src="hoteldetails.js"></script>
+
+</body>
+
+</html>

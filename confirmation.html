@@ -1,0 +1,454 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Booking Confirmed | StayEase</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header class="site-header">
+        <div class="container navbar">
+
+            <a href="index.html" class="logo">StayEase<span>.</span></a>
+
+            <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">
+                ☰
+            </button>
+
+            <nav class="nav-links" id="navLinks">
+                <a href="index.html">Home</a>
+                <a href="hotels.html">Hotels</a>
+                <a href="about.html">About</a>
+                <a href="contact.html">Contact</a>
+                <a href="my-bookings.html" class="nav-button">My Bookings</a>
+            </nav>
+
+        </div>
+    </header>
+
+
+    <!-- CONFIRMATION HERO -->
+    <section class="confirmation-hero">
+        <div class="confirmation-hero-overlay"></div>
+
+        <div class="container confirmation-hero-content">
+            <span class="section-label">STAYEASE RESERVATIONS</span>
+            <h1>Your Stay is Confirmed</h1>
+            <p>Your beautiful Coorg getaway is one step closer.</p>
+        </div>
+    </section>
+
+
+    <!-- MAIN CONFIRMATION -->
+    <main class="confirmation-page">
+
+        <div class="container confirmation-container">
+
+            <!-- SUCCESS CARD -->
+            <section class="confirmation-success-card reveal">
+
+                <div class="confirmation-success-icon">✓</div>
+
+                <span class="section-label">RESERVATION SUCCESSFUL</span>
+
+                <h2>Thank You for Booking!</h2>
+
+                <p id="confirmationMessage">
+                    Your booking has been successfully confirmed.
+                </p>
+
+                <div class="booking-id-panel">
+
+                    <div>
+                        <span>YOUR BOOKING REFERENCE</span>
+                        <strong id="confirmationBookingId">Loading...</strong>
+                    </div>
+
+                    <button type="button" id="copyBookingIdButton">
+                        Copy ID
+                    </button>
+
+                </div>
+
+                <p class="confirmation-booking-date">
+                    Booking Date:
+                    <strong id="confirmationDate">Loading...</strong>
+                </p>
+
+            </section>
+
+
+            <!-- RESERVATION HEADING -->
+            <div class="confirmation-section-heading reveal">
+
+                <div>
+                    <span class="section-label">YOUR RESERVATION</span>
+                    <h2>Booking Overview</h2>
+                </div>
+
+                <span class="booking-status" id="bookingStatus">
+                    Confirmed
+                </span>
+
+            </div>
+
+
+            <!-- HOTEL AND STAY DETAILS -->
+            <section class="confirmation-main-grid reveal">
+
+                <div class="confirmation-hotel-card">
+
+                    <div class="confirmation-hotel-image">
+                        <img
+                            id="confirmationHotelImage"
+                            src="https://images.unsplash.com/photo-1445019980597-93fa8acb246c?auto=format&fit=crop&w=1200&q=85"
+                            alt="Hotel accommodation"
+                        >
+                    </div>
+
+                    <div class="confirmation-hotel-info">
+
+                        <span class="section-label">YOUR SELECTED HOTEL</span>
+
+                        <h3 id="confirmationHotelName">
+                            Loading hotel...
+                        </h3>
+
+                        <p id="confirmationHotelLocation">
+                            Madikeri, Coorg
+                        </p>
+
+                        <div class="confirmation-room-label">
+                            <span>Selected Room</span>
+                            <strong id="confirmationRoomName">Loading room...</strong>
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- STAY INFORMATION -->
+                <div class="confirmation-stay-card">
+
+                    <span class="section-label">YOUR STAY</span>
+
+                    <h3>Reservation Details</h3>
+
+                    <div class="stay-date-grid">
+
+                        <div class="stay-date-item">
+                            <span>CHECK-IN</span>
+                            <strong id="confirmationCheckin">--</strong>
+                        </div>
+
+                        <div class="stay-date-item">
+                            <span>CHECK-OUT</span>
+                            <strong id="confirmationCheckout">--</strong>
+                        </div>
+
+                    </div>
+
+                    <div class="stay-detail-list">
+
+                        <div>
+                            <span>Duration</span>
+                            <strong id="confirmationNights">--</strong>
+                        </div>
+
+                        <div>
+                            <span>Guests</span>
+                            <strong id="confirmationGuests">--</strong>
+                        </div>
+
+                        <div>
+                            <span>Rooms</span>
+                            <strong id="confirmationRooms">--</strong>
+                        </div>
+
+                        <div>
+                            <span>Payment Method</span>
+                            <strong id="confirmationPaymentMethod">--</strong>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- GUEST INFORMATION -->
+            <section class="confirmation-card reveal">
+
+                <div class="confirmation-card-heading">
+                    <div class="confirmation-card-icon">♙</div>
+
+                    <div>
+                        <span class="section-label">TRAVELLER DETAILS</span>
+                        <h3>Guest Information</h3>
+                    </div>
+                </div>
+
+                <div class="guest-details-grid">
+
+                    <div>
+                        <span>Guest Name</span>
+                        <strong id="confirmationGuestName">--</strong>
+                    </div>
+
+                    <div>
+                        <span>Email Address</span>
+                        <strong id="confirmationGuestEmail">--</strong>
+                    </div>
+
+                    <div>
+                        <span>Phone Number</span>
+                        <strong id="confirmationGuestPhone">--</strong>
+                    </div>
+
+                    <div>
+                        <span>Country</span>
+                        <strong id="confirmationGuestCountry">--</strong>
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- PAYMENT SUMMARY -->
+            <section class="confirmation-card payment-summary-card reveal">
+
+                <div class="confirmation-card-heading">
+                    <div class="confirmation-card-icon">₹</div>
+
+                    <div>
+                        <span class="section-label">TRANSACTION DETAILS</span>
+                        <h3>Payment Summary</h3>
+                    </div>
+                </div>
+
+                <div class="confirmation-price-list">
+
+                    <div class="confirmation-price-row">
+                        <span>Room Charges</span>
+                        <strong id="confirmationSubtotal">₹0</strong>
+                    </div>
+
+                    <div class="confirmation-price-row">
+                        <span>Taxes (5%)</span>
+                        <strong id="confirmationTax">₹0</strong>
+                    </div>
+
+                    <div class="confirmation-price-row">
+                        <span>Service Fee</span>
+                        <strong id="confirmationServiceFee">₹0</strong>
+                    </div>
+
+                    <div class="confirmation-price-row total-row">
+                        <span>Total Amount</span>
+                        <strong id="confirmationTotal">₹0</strong>
+                    </div>
+
+                </div>
+
+                <div class="payment-status-box">
+                    <span>Payment Status</span>
+                    <strong id="confirmationPaymentStatus">Loading...</strong>
+                </div>
+
+                <p class="demo-payment-note">
+                    <span>ⓘ</span>
+                    This is a demonstration booking system. No real payment is processed.
+                </p>
+
+            </section>
+
+
+            <!-- SPECIAL REQUEST -->
+            <section class="confirmation-card reveal">
+
+                <div class="confirmation-card-heading">
+                    <div class="confirmation-card-icon">✦</div>
+
+                    <div>
+                        <span class="section-label">PERSONAL PREFERENCES</span>
+                        <h3>Special Requests</h3>
+                    </div>
+                </div>
+
+                <p class="confirmation-special-request" id="confirmationSpecialRequest">
+                    No special requests added.
+                </p>
+
+            </section>
+
+
+            <!-- IMPORTANT INFORMATION -->
+            <section class="confirmation-important-note reveal">
+
+                <h3>Before You Arrive</h3>
+
+                <ul>
+                    <li>Keep your booking reference handy during check-in.</li>
+                    <li>Carry a valid government-issued photo ID.</li>
+                    <li>Check your reservation dates before travelling.</li>
+                    <li>Payment details shown here are part of the demo application.</li>
+                </ul>
+
+            </section>
+
+
+            <!-- ACTION BUTTONS -->
+            <section class="confirmation-actions reveal">
+
+                <a href="index.html" class="primary-button">
+                    Explore StayEase
+                </a>
+
+                <a href="my-bookings.html" class="secondary-button">
+                    View My Bookings
+                </a>
+
+                <button type="button" class="secondary-button" id="printBookingButton">
+                    Print Confirmation
+                </button>
+
+            </section>
+
+        </div>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+
+        <div class="container footer-grid">
+
+            <div class="footer-column">
+                <a href="index.html" class="logo">StayEase<span>.</span></a>
+
+                <p>
+                    Discover exceptional stays and unforgettable
+                    experiences in the beautiful hills of Coorg.
+                </p>
+            </div>
+
+            <div class="footer-column">
+                <h3>Quick Links</h3>
+                <a href="index.html">Home</a>
+                <a href="hotels.html">Hotels</a>
+                <a href="about.html">About Us</a>
+                <a href="contact.html">Contact</a>
+            </div>
+
+            <div class="footer-column">
+                <h3>Guest Services</h3>
+                <a href="my-bookings.html">My Bookings</a>
+                <a href="room-details.html">Room Details</a>
+                <a href="contact.html">Help & Support</a>
+            </div>
+
+            <div class="footer-column">
+                <h3>Contact</h3>
+                <p>Madikeri, Coorg, Karnataka</p>
+                <p>support@stayease.com</p>
+                <p>+91 98765 43210</p>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            <p>© 2026 StayEase. All Rights Reserved.</p>
+            <p>Where Luxury Meets Nature.</p>
+        </div>
+
+    </footer>
+
+
+    <!-- EXISTING CONFIRMATION JAVASCRIPT -->
+    <script src="confirmation.js"></script>
+
+
+    <!-- PAGE INTERACTIONS -->
+    <script>
+        // COPY BOOKING ID
+        const copyBookingButton = document.getElementById("copyBookingIdButton");
+
+        copyBookingButton.addEventListener("click", async function () {
+
+            const bookingId = document.getElementById("confirmationBookingId").textContent.trim();
+
+            if (!bookingId || bookingId === "Loading...") {
+                alert("Booking ID is not available yet.");
+                return;
+            }
+
+            try {
+                await navigator.clipboard.writeText(bookingId);
+
+                copyBookingButton.textContent = "Copied!";
+
+                setTimeout(function () {
+                    copyBookingButton.textContent = "Copy ID";
+                }, 2000);
+
+            } catch (error) {
+                alert("Unable to copy automatically. Please select and copy your booking ID.");
+            }
+
+        });
+
+
+        // PRINT CONFIRMATION
+        document.getElementById("printBookingButton").addEventListener("click", function () {
+            window.print();
+        });
+
+
+        // SCROLL REVEAL
+        const confirmationReveal = document.querySelectorAll(".reveal");
+
+        if ("IntersectionObserver" in window) {
+
+            const confirmationObserver = new IntersectionObserver(function (entries) {
+
+                entries.forEach(function (entry) {
+
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add("visible");
+                        confirmationObserver.unobserve(entry.target);
+                    }
+
+                });
+
+            }, { threshold: 0.12 });
+
+            confirmationReveal.forEach(function (element) {
+                confirmationObserver.observe(element);
+            });
+
+        } else {
+            confirmationReveal.forEach(function (element) {
+                element.classList.add("visible");
+            });
+        }
+
+    </script>
+
+</body>
+</html>

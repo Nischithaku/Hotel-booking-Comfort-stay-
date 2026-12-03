@@ -1,0 +1,288 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Search Results | StayEase</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header class="site-header">
+        <div class="container navbar">
+
+            <a href="index.html" class="logo">
+                StayEase<span>.</span>
+            </a>
+
+            <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">
+                ☰
+            </button>
+
+            <nav class="nav-links" id="navLinks">
+                <a href="index.html">Home</a>
+                <a href="hotels.html">Hotels</a>
+                <a href="about.html">About</a>
+                <a href="contact.html">Contact</a>
+                <a href="my-bookings.html" class="nav-button">My Bookings</a>
+            </nav>
+
+        </div>
+    </header>
+
+
+    <!-- PAGE BANNER -->
+    <section class="page-banner">
+        <div class="container">
+            <span class="section-label">FIND YOUR PERFECT STAY</span>
+            <h1>Search Results</h1>
+            <p>Explore luxury stays in the beautiful hills of Coorg.</p>
+        </div>
+    </section>
+
+
+    <!-- SEARCH RESULTS PAGE -->
+    <main class="search-results-page">
+
+        <div class="container">
+
+            <!-- SEARCH SUMMARY -->
+            <section class="search-summary">
+
+                <div>
+                    <span class="section-label">YOUR SEARCH</span>
+                    <h2 id="searchResultHeading">Hotels in Madikeri</h2>
+                    <p id="searchSummaryText">
+                        Discover the best stays for your journey.
+                    </p>
+                </div>
+
+                <a href="index.html" class="secondary-button">
+                    Modify Search
+                </a>
+
+            </section>
+
+
+            <!-- SEARCH DETAILS -->
+            <div class="search-details-grid">
+
+                <div class="search-detail-item">
+                    <span>DESTINATION</span>
+                    <strong id="resultDestination">Madikeri</strong>
+                </div>
+
+                <div class="search-detail-item">
+                    <span>CHECK-IN</span>
+                    <strong id="resultCheckin">--</strong>
+                </div>
+
+                <div class="search-detail-item">
+                    <span>CHECK-OUT</span>
+                    <strong id="resultCheckout">--</strong>
+                </div>
+
+                <div class="search-detail-item">
+                    <span>GUESTS</span>
+                    <strong id="resultGuests">1 Guest</strong>
+                </div>
+
+                <div class="search-detail-item">
+                    <span>ROOMS</span>
+                    <strong id="resultRooms">1 Room</strong>
+                </div>
+
+            </div>
+
+
+            <!-- RESULTS LAYOUT -->
+            <div class="search-results-layout">
+
+                <!-- FILTER SIDEBAR -->
+                <aside class="search-filter-panel">
+
+                    <h3>Filter Results</h3>
+
+                    <div class="filter-group">
+                        <label for="resultCategoryFilter">
+                            Hotel Category
+                        </label>
+
+                        <select id="resultCategoryFilter">
+                            <option value="all">All Categories</option>
+                            <option value="luxury">Luxury</option>
+                            <option value="premium">Premium</option>
+                            <option value="nature">Nature</option>
+                            <option value="budget">Budget</option>
+                        </select>
+                    </div>
+
+
+                    <div class="filter-group">
+                        <label for="resultPriceFilter">
+                            Maximum Price Per Night
+                        </label>
+
+                        <select id="resultPriceFilter">
+                            <option value="all">Any Price</option>
+                            <option value="5000">Up to ₹5,000</option>
+                            <option value="8000">Up to ₹8,000</option>
+                            <option value="12000">Up to ₹12,000</option>
+                            <option value="20000">Up to ₹20,000</option>
+                        </select>
+                    </div>
+
+
+                    <div class="filter-group">
+                        <label for="resultRatingFilter">
+                            Minimum Rating
+                        </label>
+
+                        <select id="resultRatingFilter">
+                            <option value="0">All Ratings</option>
+                            <option value="3">3+ Stars</option>
+                            <option value="4">4+ Stars</option>
+                            <option value="4.5">4.5+ Stars</option>
+                        </select>
+                    </div>
+
+
+                    <button
+                        type="button"
+                        id="clearSearchFilters"
+                        class="secondary-button filter-clear-button">
+                        Clear Filters
+                    </button>
+
+                </aside>
+
+
+                <!-- HOTEL RESULTS -->
+                <section class="search-results-content">
+
+                    <div class="search-results-toolbar">
+
+                        <div>
+                            <h3>Available Hotels</h3>
+                            <p id="searchHotelCount">Loading hotels...</p>
+                        </div>
+
+                        <div class="search-sort">
+                            <label for="resultSort">Sort By</label>
+
+                            <select id="resultSort">
+                                <option value="recommended">Recommended</option>
+                                <option value="low">Price: Low to High</option>
+                                <option value="high">Price: High to Low</option>
+                                <option value="rating">Top Rated</option>
+                            </select>
+                        </div>
+
+                    </div>
+
+
+                    <div id="searchHotelGrid" class="search-hotel-grid">
+
+                        <!-- Hotels will be generated using JavaScript -->
+
+                    </div>
+
+
+                    <!-- EMPTY RESULTS -->
+                    <div id="searchNoResults" class="search-no-results" hidden>
+
+                        <div class="empty-bookings-icon">
+                            <span>⌕</span>
+                        </div>
+
+                        <h3>No Hotels Found</h3>
+
+                        <p>
+                            No hotels match your current search and filters.
+                            Try changing your filter options.
+                        </p>
+
+                        <button
+                            type="button"
+                            id="emptyClearFilters"
+                            class="primary-button">
+                            Clear Filters
+                        </button>
+
+                    </div>
+
+                </section>
+
+            </div>
+
+        </div>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+
+        <div class="container footer-grid">
+
+            <div class="footer-column">
+                <a href="index.html" class="logo">
+                    StayEase<span>.</span>
+                </a>
+
+                <p>
+                    Discover exceptional stays and unforgettable
+                    experiences in the beautiful hills of Coorg.
+                </p>
+            </div>
+
+            <div class="footer-column">
+                <h3>Quick Links</h3>
+                <a href="index.html">Home</a>
+                <a href="hotels.html">Hotels</a>
+                <a href="about.html">About Us</a>
+                <a href="contact.html">Contact</a>
+            </div>
+
+            <div class="footer-column">
+                <h3>Guest Services</h3>
+                <a href="my-bookings.html">My Bookings</a>
+                <a href="room-details.html">Room Details</a>
+                <a href="contact.html">Help & Support</a>
+            </div>
+
+            <div class="footer-column">
+                <h3>Contact</h3>
+                <p>Madikeri, Coorg, Karnataka</p>
+                <p>support@stayease.com</p>
+                <p>+91 98765 43210</p>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            <p>© 2026 StayEase. All Rights Reserved.</p>
+            <p>Where Luxury Meets Nature.</p>
+        </div>
+
+    </footer>
+
+
+    <!-- JAVASCRIPT -->
+    <script src="hotel.js"></script>
+        <script src="search-results.js"></script>
+
+
+
+</body>
+</html>

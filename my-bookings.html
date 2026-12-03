@@ -1,0 +1,194 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>My Bookings | StayEase</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header class="site-header">
+        <div class="container navbar">
+
+            <a href="index.html" class="logo">
+                StayEase<span>.</span>
+            </a>
+
+            <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">
+                ☰
+            </button>
+
+            <nav class="nav-links" id="navLinks">
+                <a href="index.html">Home</a>
+                <a href="hotels.html">Hotels</a>
+                <a href="about.html">About</a>
+                <a href="contact.html">Contact</a>
+                <a href="my-bookings.html" class="nav-button">My Bookings</a>
+            </nav>
+
+        </div>
+    </header>
+
+
+    <!-- PAGE BANNER -->
+    <section class="page-banner">
+        <div class="container">
+            <span class="section-label">YOUR STAYEASE ACCOUNT</span>
+            <h1>My Bookings</h1>
+            <p>Manage your reservations and explore your booking history.</p>
+        </div>
+    </section>
+
+
+    <!-- MY BOOKINGS SECTION -->
+    <main class="my-bookings-page">
+        <div class="container">
+
+            <div class="my-bookings-heading">
+                <div>
+                    <span class="section-label">RESERVATION HISTORY</span>
+                    <h2>Your Bookings</h2>
+                    <p>All your hotel reservations in one place.</p>
+                </div>
+
+                <a href="hotels.html" class="primary-button">
+                    Explore Hotels
+                </a>
+            </div>
+
+
+            <!-- BOOKING SUMMARY -->
+            <div class="booking-stats-grid">
+
+                <div class="booking-stat-card">
+                    <span>Total Bookings</span>
+                    <h3 id="totalBookings">0</h3>
+                </div>
+
+                <div class="booking-stat-card">
+                    <span>Confirmed</span>
+                    <h3 id="confirmedBookings">0</h3>
+                </div>
+
+                <div class="booking-stat-card">
+                    <span>Cancelled</span>
+                    <h3 id="cancelledBookings">0</h3>
+                </div>
+
+            </div>
+
+
+            <!-- BOOKING FILTER -->
+            <div class="booking-filter-section">
+
+                <h3>Booking History</h3>
+
+                <select id="bookingStatusFilter">
+                    <option value="all">All Bookings</option>
+                    <option value="Confirmed">Confirmed</option>
+                    <option value="Cancelled">Cancelled</option>
+                </select>
+
+            </div>
+
+
+            <!-- BOOKINGS CONTAINER -->
+            <div id="bookingsContainer" class="bookings-container">
+
+                <!-- Booking cards will be displayed using JavaScript -->
+
+            </div>
+
+
+            <!-- EMPTY STATE -->
+            <div id="emptyBookings" class="empty-bookings" hidden>
+
+                <div class="empty-bookings-icon">
+                    <span>⌂</span>
+                </div>
+
+                <h2>No Bookings Yet</h2>
+
+                <p>
+                    You haven't made any reservations yet.
+                    Discover beautiful stays in Madikeri and Coorg.
+                </p>
+
+                <a href="hotels.html" class="primary-button">
+                    Explore Hotels
+                </a>
+
+            </div>
+
+
+            <!-- MESSAGE -->
+            <p id="bookingsMessage" class="bookings-message" role="status"></p>
+
+        </div>
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+
+        <div class="container footer-grid">
+
+            <div class="footer-column">
+                <a href="index.html" class="logo">
+                    StayEase<span>.</span>
+                </a>
+
+                <p>
+                    Discover exceptional stays and unforgettable
+                    experiences in the beautiful hills of Coorg.
+                </p>
+            </div>
+
+            <div class="footer-column">
+                <h3>Quick Links</h3>
+                <a href="index.html">Home</a>
+                <a href="hotels.html">Hotels</a>
+                <a href="about.html">About Us</a>
+                <a href="contact.html">Contact</a>
+            </div>
+
+            <div class="footer-column">
+                <h3>Guest Services</h3>
+                <a href="my-bookings.html">My Bookings</a>
+                <a href="room-details.html">Room Details</a>
+                <a href="contact.html">Help & Support</a>
+            </div>
+
+            <div class="footer-column">
+                <h3>Contact</h3>
+                <p>Madikeri, Coorg, Karnataka</p>
+                <p>support@stayease.com</p>
+                <p>+91 98765 43210</p>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            <p>© 2026 StayEase. All Rights Reserved.</p>
+            <p>Where Luxury Meets Nature.</p>
+        </div>
+
+    </footer>
+
+
+    <!-- JAVASCRIPT -->
+    <script src="my-bookings.js"></script>
+
+</body>
+</html>

@@ -81,13 +81,18 @@
     <!-- NAVIGATION BAR END -->
 
 
-    <!-- HERO SECTION START -->
-    <section class="hero">
+    
+<!-- HERO SECTION START -->
+<section class="hero hero-3d">
 
-        <!-- Dark overlay over background image -->
-        <div class="hero-overlay"></div>
+    <div class="hero-overlay"></div>
 
-        <!-- Hero content -->
+    <!-- Animated background elements -->
+    <div class="hero-particles"></div>
+
+    <div class="hero-main-container">
+
+        <!-- LEFT SIDE CONTENT -->
         <div class="hero-content">
 
             <p class="hero-tagline">
@@ -106,7 +111,6 @@
                 coffee plantations and breathtaking landscapes.
             </p>
 
-            <!-- Hero buttons -->
             <div class="hero-buttons">
 
                 <a href="#featured-hotels" class="primary-button">
@@ -119,21 +123,51 @@
 
             </div>
 
-        </div>
-
-        <!-- Location coordinates -->
-        <div class="hero-bottom">
-
-            <span>12.4244° N</span>
-
-            <span>75.7382° E</span>
-
-            <span>COORG · KARNATAKA · INDIA</span>
+            <div class="hero-trust">
+                <span>✦ Handpicked Stays</span>
+                <span>✦ Exceptional Experiences</span>
+            </div>
 
         </div>
 
-    </section>
-    <!-- HERO SECTION END -->
+        <!-- RIGHT SIDE 3D VISUAL -->
+        <div class="hero-visual-3d" id="hero3DScene">
+
+            <div class="hero-orbit hero-orbit-one"></div>
+            <div class="hero-orbit hero-orbit-two"></div>
+
+            <div class="hero-image-card" id="hero3DCard">
+
+                <img
+                    src="coorgwilderness.jfif"
+                    alt="Luxury resort surrounded by the nature of Coorg"
+                >
+
+                <div class="hero-image-caption">
+                    <span>DISCOVER MADIKERI</span>
+                    <h3>Nature. Luxury. Serenity.</h3>
+                </div>
+
+            </div>
+
+            <div class="hero-floating-card hero-floating-top">
+                <span>✦</span>
+                <div>
+                    <strong>Premium Escapes</strong>
+                    <small>Discover exceptional stays</small>
+                </div>
+            </div>
+
+            
+
+        </div>
+
+    </div>
+
+    
+</section>
+<!-- HERO SECTION END -->
+
 
 
     <!-- HOTEL SEARCH SECTION START -->
@@ -654,7 +688,7 @@
 </footer>
 
 <!-- ================= END FOOTER ================= -->
-
-
+<script src="app.js"></script>
 </body>
 </html>
+

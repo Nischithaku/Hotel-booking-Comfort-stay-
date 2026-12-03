@@ -1,381 +1,454 @@
 
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Payment | StayEase</title>
+    <title>Secure Checkout | StayEase</title>
 
     <link rel="stylesheet" href="style.css">
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
 </head>
 
-<body>
+<body class="stayease-payment-body">
 
     <!-- HEADER -->
     <header class="site-header">
         <div class="container navbar">
 
-            <a href="index.html" class="logo">
-                StayEase<span>.</span>
-            </a>
+            <a href="index.html" class="logo">StayEase<span>.</span></a>
+
+            <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">
+                ☰
+            </button>
 
             <nav class="nav-links" id="navLinks">
                 <a href="index.html">Home</a>
                 <a href="hotels.html">Hotels</a>
                 <a href="about.html">About</a>
                 <a href="contact.html">Contact</a>
-                <a href="my-bookings.html">My Bookings</a>
+                <a href="my-bookings.html" class="nav-button">My Bookings</a>
             </nav>
-
-            <button class="menu-toggle" id="menuToggle">
-                ☰
-            </button>
 
         </div>
     </header>
 
 
-    <!-- PAGE BANNER -->
-    <section class="page-banner">
-        <div class="container">
+    <!-- PAYMENT HERO -->
+    <section class="payment-hero">
+        <div class="payment-hero-overlay"></div>
 
-            <p>SECURE YOUR RESERVATION</p>
+        <div class="container payment-hero-content">
 
-            <h1>Complete Payment</h1>
+            <span class="section-label">STAYEASE CHECKOUT EXPERIENCE</span>
 
-            <p>
-                Just one more step towards your perfect Coorg getaway.
-            </p>
+            <h1>Complete Your Payment</h1>
+
+            <p>One final step before your unforgettable Coorg getaway.</p>
+
+            <div class="payment-progress">
+                <div class="payment-progress-step completed">
+                    <span>✓</span>
+                    <small>Booking</small>
+                </div>
+
+                <div class="payment-progress-line completed"></div>
+
+                <div class="payment-progress-step active">
+                    <span>2</span>
+                    <small>Payment</small>
+                </div>
+
+                <div class="payment-progress-line"></div>
+
+                <div class="payment-progress-step">
+                    <span>3</span>
+                    <small>Confirmation</small>
+                </div>
+            </div>
 
         </div>
     </section>
 
 
-    <!-- PAYMENT SECTION -->
-    <section class="container payment-page">
-
-        <div class="payment-heading">
-
-            <p class="section-label">PAYMENT DETAILS</p>
-
-            <h2>Choose Your Payment Method</h2>
-
-            <p>
-                Review your reservation and select how you would
-                like to pay.
-            </p>
-
-        </div>
-
-
-        <div class="payment-layout">
-
-            <!-- LEFT PAYMENT FORM -->
-            <div class="payment-form-card">
-
-                <form id="paymentForm">
-
-                    <h3>Payment Options</h3>
-
-                    <p class="form-description">
-                        Select your preferred payment method.
-                    </p>
-
-
-                    <!-- UPI -->
-                    <label class="payment-option">
-
-                        <input
-                            type="radio"
-                            name="paymentMethod"
-                            value="UPI"
-                            checked
-                        >
-
-                        <span class="payment-option-content">
-
-                            <span class="payment-option-icon">📱</span>
-
-                            <span>
-                                <strong>UPI Payment</strong>
-                                <small>Google Pay, PhonePe, Paytm</small>
-                            </span>
-
-                        </span>
-
-                    </label>
-
-
-                    <!-- CARD -->
-                    <label class="payment-option">
-
-                        <input
-                            type="radio"
-                            name="paymentMethod"
-                            value="Card"
-                        >
-
-                        <span class="payment-option-content">
-
-                            <span class="payment-option-icon">💳</span>
-
-                            <span>
-                                <strong>Credit / Debit Card</strong>
-                                <small>Visa, Mastercard and RuPay</small>
-                            </span>
-
-                        </span>
-
-                    </label>
-
-
-                    <!-- CASH -->
-                    <label class="payment-option">
-
-                        <input
-                            type="radio"
-                            name="paymentMethod"
-                            value="Cash on Arrival"
-                        >
-
-                        <span class="payment-option-content">
-
-                            <span class="payment-option-icon">🏨</span>
-
-                            <span>
-                                <strong>Pay at Hotel</strong>
-                                <small>Pay when you arrive at the hotel</small>
-                            </span>
-
-                        </span>
-
-                    </label>
-
-
-                    <!-- UPI DETAILS -->
-                    <div id="upiFields" class="payment-method-fields">
-
-                        <h4>UPI Details</h4>
-
-                        <div class="form-group">
-
-                            <label for="upiId">UPI ID</label>
-
-                            <input
-                                type="text"
-                                id="upiId"
-                                placeholder="example@upi"
-                            >
-
-                        </div>
-
-                    </div>
-
-
-                    <!-- CARD DETAILS -->
-                    <div id="cardFields" class="payment-method-fields" hidden>
-
-                        <h4>Card Details</h4>
-
-                        <div class="form-group">
-
-                            <label for="cardName">Cardholder Name</label>
-
-                            <input
-                                type="text"
-                                id="cardName"
-                                placeholder="Name on card"
-                            >
-
-                        </div>
-
-
-                        <div class="form-group">
-
-                            <label for="cardNumber">Card Number</label>
-
-                            <input
-                                type="text"
-                                id="cardNumber"
-                                placeholder="1234 5678 9012 3456"
-                                maxlength="19"
-                                inputmode="numeric"
-                            >
-
-                        </div>
-
-
-                        <div class="card-input-grid">
-
-                            <div class="form-group">
-
-                                <label for="cardExpiry">Expiry Date</label>
-
-                                <input
-                                    type="text"
-                                    id="cardExpiry"
-                                    placeholder="MM/YY"
-                                    maxlength="5"
-                                >
-
-                            </div>
-
-
-                            <div class="form-group">
-
-                                <label for="cardCVV">CVV</label>
-
-                                <input
-                                    type="password"
-                                    id="cardCVV"
-                                    placeholder="123"
-                                    maxlength="4"
-                                    inputmode="numeric"
-                                >
-
-                            </div>
-
-                        </div>
-
-                    </div>
-
-
-                    <p id="paymentError" class="payment-error"></p>
-
-
-                    <button
-                        type="submit"
-                        class="primary-button payment-submit"
-                        id="payNowButton"
-                    >
-                        Confirm Payment
-                    </button>
-
-
-                    <p class="payment-security-note">
-                        🔒 Demo checkout only. No real payment will be
-                        processed or card details transmitted.
-                    </p>
-
-                </form>
-
+    <!-- MAIN PAYMENT AREA -->
+    <main class="payment-page">
+
+        <div class="container payment-container">
+
+            <div class="payment-heading">
+                <span class="section-label">SECURE CHECKOUT</span>
+                <h2>Choose How You'd Like to Pay</h2>
+                <p>Select your preferred payment method and review your reservation.</p>
             </div>
 
 
-            <!-- RIGHT: PAYMENT SUMMARY -->
-            <aside class="payment-summary-card">
+            <div class="payment-layout">
 
-                <p class="section-label">YOUR RESERVATION</p>
+                <!-- LEFT: PAYMENT FORM -->
+                <section class="payment-form-card">
 
-                <h3>Order Summary</h3>
+                    <div class="payment-card-heading">
+                        <div class="payment-heading-icon">₹</div>
 
-
-                <div class="payment-hotel-image">
-
-                    <img
-                        src="https://images.unsplash.com/photo-1611892440504-42a792e24d32?w=900"
-                        alt="Luxury hotel room"
-                    >
-
-                </div>
+                        <div>
+                            <h3>Payment Method</h3>
+                            <p>Choose one of the available options below.</p>
+                        </div>
+                    </div>
 
 
-                <div class="payment-summary-details">
+                    <form id="paymentForm">
 
-                    <h4 id="paymentHotelName">
-                        Selected Hotel
-                    </h4>
+                        <!-- PAYMENT OPTIONS -->
+                        <div class="payment-options-grid">
 
-                    <p id="paymentHotelLocation">
-                        Madikeri, Coorg
-                    </p>
+                            <label class="payment-option">
 
-                    <div class="payment-divider"></div>
+                                <input
+                                    type="radio"
+                                    name="paymentMethod"
+                                    value="UPI"
+                                    checked
+                                >
 
-                    <p>
-                        <span>Room</span>
-                        <strong id="paymentRoomName">-</strong>
-                    </p>
+                                <span class="payment-option-content">
 
-                    <p>
-                        <span>Check-in</span>
-                        <strong id="paymentCheckin">-</strong>
-                    </p>
+                                    <span class="payment-option-icon">📱</span>
 
-                    <p>
-                        <span>Check-out</span>
-                        <strong id="paymentCheckout">-</strong>
-                    </p>
+                                    <span class="payment-option-text">
+                                        <strong>UPI Payment</strong>
+                                        <small>Google Pay, PhonePe, Paytm</small>
+                                    </span>
 
-                    <p>
-                        <span>Guests</span>
-                        <strong id="paymentGuests">-</strong>
-                    </p>
+                                    <span class="payment-radio-indicator"></span>
 
-                    <p>
-                        <span>Nights</span>
-                        <strong id="paymentNights">-</strong>
-                    </p>
+                                </span>
 
-                </div>
+                            </label>
 
 
-                <div class="payment-divider"></div>
+                            <label class="payment-option">
+
+                                <input
+                                    type="radio"
+                                    name="paymentMethod"
+                                    value="Card"
+                                >
+
+                                <span class="payment-option-content">
+
+                                    <span class="payment-option-icon">💳</span>
+
+                                    <span class="payment-option-text">
+                                        <strong>Debit / Credit Card</strong>
+                                        <small>Visa, Mastercard, RuPay</small>
+                                    </span>
+
+                                    <span class="payment-radio-indicator"></span>
+
+                                </span>
+
+                            </label>
 
 
-                <div class="payment-price-details">
+                            <label class="payment-option">
 
-                    <p>
-                        <span>Room Price</span>
-                        <strong id="paymentSubtotal">₹0</strong>
-                    </p>
+                                <input
+                                    type="radio"
+                                    name="paymentMethod"
+                                    value="Cash on Arrival"
+                                >
 
-                    <p>
-                        <span>Taxes</span>
-                        <strong id="paymentTax">₹0</strong>
-                    </p>
+                                <span class="payment-option-content">
 
-                    <p>
-                        <span>Service Fee</span>
-                        <strong id="paymentServiceFee">₹0</strong>
-                    </p>
+                                    <span class="payment-option-icon">🏨</span>
 
-                    <div class="payment-total">
+                                    <span class="payment-option-text">
+                                        <strong>Pay at Hotel</strong>
+                                        <small>Pay when you arrive</small>
+                                    </span>
 
-                        <span>Total Payable</span>
+                                    <span class="payment-radio-indicator"></span>
 
-                        <strong id="paymentTotal">₹0</strong>
+                                </span>
+
+                            </label>
+
+                        </div>
+
+
+                        <!-- UPI DETAILS -->
+                        <div id="upiFields" class="payment-method-fields">
+
+                            <div class="payment-method-title">
+                                <span class="method-number">01</span>
+                                <div>
+                                    <h4>UPI Details</h4>
+                                    <p>Enter a demo UPI ID to continue.</p>
+                                </div>
+                            </div>
+
+                            <div class="form-group">
+
+                                <label for="upiId">UPI ID</label>
+
+                                <input
+                                    type="text"
+                                    id="upiId"
+                                    placeholder="example@upi"
+                                    autocomplete="off"
+                                >
+
+                                <small class="input-hint">
+                                    Example format: username@bank
+                                </small>
+
+                            </div>
+
+                        </div>
+
+
+                        <!-- CARD DETAILS -->
+                        <div id="cardFields" class="payment-method-fields" hidden>
+
+                            <div class="payment-method-title">
+                                <span class="method-number">02</span>
+                                <div>
+                                    <h4>Card Information</h4>
+                                    <p>Enter fictional test details only.</p>
+                                </div>
+                            </div>
+
+                            <div class="form-group">
+
+                                <label for="cardName">Cardholder Name</label>
+
+                                <input
+                                    type="text"
+                                    id="cardName"
+                                    placeholder="Name on card"
+                                    autocomplete="off"
+                                >
+
+                            </div>
+
+
+                            <div class="form-group">
+
+                                <label for="cardNumber">Card Number</label>
+
+                                <input
+                                    type="text"
+                                    id="cardNumber"
+                                    placeholder="1234 5678 9012 3456"
+                                    maxlength="19"
+                                    inputmode="numeric"
+                                    autocomplete="off"
+                                >
+
+                            </div>
+
+
+                            <div class="card-input-grid">
+
+                                <div class="form-group">
+
+                                    <label for="cardExpiry">Expiry Date</label>
+
+                                    <input
+                                        type="text"
+                                        id="cardExpiry"
+                                        placeholder="MM/YY"
+                                        maxlength="5"
+                                        autocomplete="off"
+                                    >
+
+                                </div>
+
+
+                                <div class="form-group">
+
+                                    <label for="cardCVV">CVV</label>
+
+                                    <input
+                                        type="password"
+                                        id="cardCVV"
+                                        placeholder="123"
+                                        maxlength="4"
+                                        inputmode="numeric"
+                                        autocomplete="off"
+                                    >
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+
+                        <!-- PAYMENT ERROR -->
+                        <p id="paymentError" class="payment-error" role="alert"></p>
+
+
+                        <!-- PAYMENT BUTTON -->
+                        <button
+                            type="submit"
+                            class="primary-button payment-submit"
+                            id="payNowButton"
+                        >
+                            Confirm Demo Payment
+                            <span>→</span>
+                        </button>
+
+
+                        <div class="payment-security-note">
+                            <span>🔒</span>
+                            <p>
+                                Demo checkout only. No real money is transferred
+                                and no card details are sent to a payment provider.
+                                Never enter real banking credentials here.
+                            </p>
+                        </div>
+
+                    </form>
+
+                </section>
+
+
+                <!-- RIGHT: ORDER SUMMARY -->
+                <aside class="payment-summary-card">
+
+                    <div class="payment-summary-heading">
+
+                        <div>
+                            <span class="section-label">YOUR RESERVATION</span>
+                            <h3>Booking Summary</h3>
+                        </div>
+
+                        <span class="summary-lock-icon">♙</span>
 
                     </div>
 
-                </div>
 
-            </aside>
+                    <!-- HOTEL IMAGE -->
+                    <div class="payment-hotel-image">
+
+                        <img
+                            src="https://images.unsplash.com/photo-1611892440504-42a792e24d32?w=900"
+                            alt="Luxury hotel room"
+                        >
+
+                        <span class="hotel-image-tag">YOUR SELECTED STAY</span>
+
+                    </div>
+
+
+                    <!-- HOTEL INFORMATION -->
+                    <div class="payment-summary-details">
+
+                        <h4 id="paymentHotelName">Selected Hotel</h4>
+
+                        <p id="paymentHotelLocation">Madikeri, Coorg</p>
+
+
+                        <div class="payment-divider"></div>
+
+
+                        <div class="payment-detail-row">
+                            <span>Room Type</span>
+                            <strong id="paymentRoomName">-</strong>
+                        </div>
+
+                        <div class="payment-detail-row">
+                            <span>Check-in</span>
+                            <strong id="paymentCheckin">-</strong>
+                        </div>
+
+                        <div class="payment-detail-row">
+                            <span>Check-out</span>
+                            <strong id="paymentCheckout">-</strong>
+                        </div>
+
+                        <div class="payment-detail-row">
+                            <span>Guests</span>
+                            <strong id="paymentGuests">-</strong>
+                        </div>
+
+                        <div class="payment-detail-row">
+                            <span>Total Nights</span>
+                            <strong id="paymentNights">-</strong>
+                        </div>
+
+                    </div>
+
+
+                    <!-- PRICE DETAILS -->
+                    <div class="payment-price-details">
+
+                        <h4>Price Breakdown</h4>
+
+                        <div class="payment-detail-row">
+                            <span>Room Charges</span>
+                            <strong id="paymentSubtotal">₹0</strong>
+                        </div>
+
+                        <div class="payment-detail-row">
+                            <span>Taxes (5%)</span>
+                            <strong id="paymentTax">₹0</strong>
+                        </div>
+
+                        <div class="payment-detail-row">
+                            <span>Service Fee</span>
+                            <strong id="paymentServiceFee">₹0</strong>
+                        </div>
+
+
+                        <div class="payment-total">
+
+                            <div>
+                                <span>Total Payable</span>
+                                <small>Including applicable charges</small>
+                            </div>
+
+                            <strong id="paymentTotal">₹0</strong>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="payment-summary-footer">
+                        <span>✦</span>
+                        Your Coorg escape is almost ready!
+                    </div>
+
+                </aside>
+
+            </div>
 
         </div>
 
-    </section>
+    </main>
 
 
     <!-- FOOTER -->
     <footer class="site-footer">
 
         <div class="container footer-bottom">
-
             <p>© 2026 StayEase. All Rights Reserved.</p>
-
-            <p>Experience Luxury. Experience Coorg.</p>
-
+            <p>Where Luxury Meets Nature.</p>
         </div>
 
     </footer>
 
 
+    <!-- EXISTING PAYMENT JAVASCRIPT -->
     <script src="payment.js"></script>
 
 </body>
